@@ -1,4 +1,4 @@
-iris release steps:
+IRIS release steps:
 
 Prepare:
 - make sure all tickets for this release have been resolved
